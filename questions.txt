@@ -1,1 +1,16 @@
 Your questions here.
+
+- This may be a silly question but I don't see how reflection is in any way simplier than the interface. 
+    to me it seemed more complicated, and less safe. More of a statement than a question.
+- What is the difference then between an Abstract Class and an interface? I've heard my manager talk about abstract classes
+    and he's always said he likes to just call them interfaces. Is this a different thing or are these really the same thing?
+    To me I'd say they feel very similiar. They are classes (or at least class like) where they aren't meant to be instantiated
+    but provide all the minimum methods in order to fit under that category or grouping being represented by that super class or 
+    interface. Is there something crucial I am missing here?
+- Why did we make the double values of minimumTemperature and maximumTemperature methods that return the value instead of making
+    member variables (with getters)? Like would it work to make them member variables? Or are we doing it to save on overhead 
+    or something? Maybe I'm only bothered by this because I'm used to making these things member variables but is that just 
+    a convention for consistencies sake or is there a reason for doing it one way or the other? It also just seems strange
+    to me to have these hardcoded in, though now that I'm thinking about it, they would likely be hardcoded in anyway, just in 
+    the format of hardcoding a member variable. But in the case my intuition tells me to make it a const static member variable.
+    Idk, I'm kind of thinking out loud.

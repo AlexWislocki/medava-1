@@ -1,5 +1,31 @@
 package edu.uc.cs3003.medava;
 
-public class Medicine {
+public abstract class Medicine implements Shippable{
+    private String mMedicineName;
 
+    public Medicine(String medicineName){
+        mMedicineName = medicineName;
+    }
+
+    public abstract MedicineSchedule getSchedule();
+
+    public String getMedicineName(){
+        return mMedicineName;
+    }
+
+    public boolean isTemperatureRangeAcceptable(Double lowTemperature, Double highTemputerature){
+        if(this.minimumTemperature() <= lowTemperature && 
+                highTemputerature <= this.maximumTemperature()){
+            return true;
+        }
+        return false;
+    }
+
+    public double minimumTemperature(){
+        return 0.0;
+    }
+
+    public double maximumTemperature(){
+        return 100.0;
+    }
 }
